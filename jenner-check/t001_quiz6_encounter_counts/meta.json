@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_quiz6_encounter_counts",
+  "source_file": "Harris McCallum_Quiz6.sas",
+  "source_blob_sha": "3fb41dde0d5ace3f0ad9ffe3efd25197ac3aa62a",
+  "source_commit": "7993cebc6eeae3eef30d71bb3634bc96fd45eb86",
+  "tier": "mock_data",
+  "notes": "Clinical-epi GitHub Classroom quiz: counts inpatient/emergency/total 2003 encounters per patient. Script reads epi.Nencounter from an external course library (Z:\\EPI5143\\Code) not in the repo; autoexec supplies a 20-row synthetic NENCOUNTER table with the same columns (EncPatWID, EncWID, EncStartDtm, EncVisitTypeCd) so the year=2003 filter, first./last./retain flat-file, in: operator, four PROC FREQ steps, PROC SORT NODUPKEY, and PROC PRINTTO + weighted PROC FREQ/OUTPCT all run with analysis logic intact. Only env changes: external libname -> libname '.' ; hardcoded printto path Z:/EPI5143/Workfolder/Quizzes/report.txt -> ./report.txt."
+}

@@ -1,0 +1,76 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Library EPI assigned path=..
+NOTE: DATA epi.Nencounter
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote epi.Nencounter (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library EX assigned path=..
+NOTE: DATA spine
+
+
+NOTE: Read 20 rows from epi.Nencounter.
+NOTE: Wrote spine (17 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=spine
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 17 rows from spine.
+NOTE: Wrote spine1 (17 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA spine4
+
+
+NOTE: Read 17 rows from spine1.
+NOTE: Wrote spine4 (9 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_visit.spec.json
+NOTE: ODS plot written: freq_count.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA spine3
+
+
+NOTE: Read 17 rows from spine1.
+NOTE: Wrote spine3 (9 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_visit.spec.json
+NOTE: ODS plot written: freq_count.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA spine2
+
+
+NOTE: Read 17 rows from spine1.
+NOTE: Wrote spine2 (9 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_visit.spec.json
+NOTE: ODS plot written: freq_count.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=spine
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: 8 duplicate observations were deleted.
+NOTE: Read 17 rows from spine.
+NOTE: Wrote spine6 (9 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option FORMCHAR changed to |----|+|---+=|-/\<>*.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_count.spec.json
+NOTE: PROC FREQ statement used.

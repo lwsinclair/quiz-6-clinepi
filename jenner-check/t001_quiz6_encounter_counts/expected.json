@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-06-17T22:25:00Z",
+  "_captured_run_id": "r_019ed7ac15417411b95a766959ddab18",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 20 rows from epi.Nencounter.",
+    "NOTE: Wrote spine (17 rows, 4 columns).",
+    "NOTE: 8 duplicate observations were deleted.",
+    "NOTE: Wrote spine6 (9 rows, 4 columns).",
+    "NOTE: Option FORMCHAR changed to |----|+|---+=|-/\\<>*."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
